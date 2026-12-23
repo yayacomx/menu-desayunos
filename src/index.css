@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@theme {
+  --color-accent: #C06C47;
+  --color-dietary-veg: #2D6A4F;
+  --color-dietary-vegan: #1E5B5A;
+  --color-dietary-spicy: #B83A24;
+
+  --color-light-primary: #004342;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #1E5B5A;
+  --color-light-on-primary-container: #96D1CF;
+  --color-light-secondary: #944927;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FFDBCD;
+  --color-light-on-secondary-container: #591D00;
+  --color-light-tertiary: #5B3018;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #FFDBCB;
+  --color-light-on-tertiary-container: #4E250F;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #FCF9F2;
+  --color-light-on-background: #1C1C18;
+  --color-light-surface: #FCF9F2;
+  --color-light-surface-dim: #DCDAD3;
+  --color-light-surface-bright: #FCF9F2;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F6F3EC;
+  --color-light-surface-container: #F1EEE7;
+  --color-light-surface-container-high: #EBE8E1;
+  --color-light-surface-container-highest: #E5E2DB;
+  --color-light-on-surface: #1C1C18;
+  --color-light-surface-variant: #DBE4E3;
+  --color-light-on-surface-variant: #404848;
+  --color-light-outline: #707978;
+  --color-light-outline-variant: #BFC8C7;
+  --color-light-inverse-surface: #31312C;
+  --color-light-inverse-on-surface: #F3F0E9;
+  --color-light-inverse-primary: #97D1CF;
+
+  --font-display: "Baskervville", Georgia, serif;
+  --font-headline: "Baskervville", Georgia, serif;
+  --font-title: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-body: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-label: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-mono: "Source Code Pro", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-light-surface);
+    color: var(--color-light-on-surface);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes modal-backdrop-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes sheet-slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-backdrop-in {
+  animation: modal-backdrop-in 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.animate-sheet-up {
+  animation: sheet-slide-up 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}

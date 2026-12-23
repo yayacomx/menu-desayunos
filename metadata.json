@@ -1,0 +1,6 @@
+{
+  "name": "Yayaco! — Menú Digital",
+  "description": "Menú digital interactivo de Yayaco! con entradas, platillos fuertes, bebidas, filtros dietéticos, búsqueda en vivo y detalles de cada platillo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
