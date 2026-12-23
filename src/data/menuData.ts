@@ -25,7 +25,9 @@ export interface MenuCategory {
   sections: MenuSection[];
 }
 
-export const HERO_IMAGE = "/assets/aistudio/image_1_154b567d.png";
+const asset = (file: string) => `${import.meta.env.BASE_URL}assets/aistudio/${file}`;
+
+export const HERO_IMAGE = asset("image_1_154b567d.png");
 
 export const ACTION_LINKS = {
   reservar: "https://reservas.yayaco.mx",
@@ -204,7 +206,7 @@ export const MENU_DATA: Record<CategoryKey, MenuCategory> = {
             "tags": [
               "vegetariano"
             ],
-            "img": "/assets/aistudio/image_2_307ae3f7.png"
+            "img": asset("image_2_307ae3f7.png")
           },
           {
             "name": "Sándwich de pavo",
@@ -271,7 +273,7 @@ export const MENU_DATA: Record<CategoryKey, MenuCategory> = {
             "tags": [
               "vegetariano"
             ],
-            "img": "/assets/aistudio/image_3_c675f47d.png"
+            "img": asset("image_3_c675f47d.png")
           },
           {
             "name": "Salmón Toast",
@@ -402,7 +404,7 @@ export const MENU_DATA: Record<CategoryKey, MenuCategory> = {
             "name": "Bowl de salmón",
             "price": "$265",
             "desc": "Arroz integral, verduras encurtidas (pepino y zanahoria), aguacate, col morada, germen de alfalfa y salmón horneado en salsa agridulce.",
-            "img": "/assets/aistudio/image_4_b013c79f.png"
+            "img": asset("image_4_b013c79f.png")
           },
           {
             "name": "Bowl de atún",
@@ -422,7 +424,7 @@ export const MENU_DATA: Record<CategoryKey, MenuCategory> = {
             "tags": [
               "vegetariano"
             ],
-            "img": "/assets/aistudio/image_5_de43a95b.png"
+            "img": asset("image_5_de43a95b.png")
           },
           {
             "name": "Cacao Bowl (480 ml)",
@@ -444,7 +446,7 @@ export const MENU_DATA: Record<CategoryKey, MenuCategory> = {
             "name": "Rollos vietnamita",
             "price": "$147",
             "desc": "Ensalada de pollo al curry (manzana, pasas, almendras, jengibre y zanahoria) y lechuga enrollados en hoja de arroz con dip hindú.",
-            "img": "/assets/aistudio/image_6_2fafe505.png"
+            "img": asset("image_6_2fafe505.png")
           },
           {
             "name": "Burrito mediterráneo",
@@ -478,7 +480,7 @@ export const MENU_DATA: Record<CategoryKey, MenuCategory> = {
             "tags": [
               "vegetariano"
             ],
-            "img": "/assets/aistudio/image_7_11cda69b.png"
+            "img": asset("image_7_11cda69b.png")
           },
           {
             "name": "Omelette de champiñones, panela y salsa poblana",
@@ -565,7 +567,7 @@ export const MENU_DATA: Record<CategoryKey, MenuCategory> = {
               "Chico (275 ml): $52",
               "Grande (460 ml): $73"
             ],
-            "img": "/assets/aistudio/DSC09764_39867c53.jpg"
+            "img": asset("DSC09764_39867c53.jpg")
           },
           {
             "name": "Radiante",
@@ -706,7 +708,7 @@ export const MENU_DATA: Record<CategoryKey, MenuCategory> = {
             "name": "Flat white",
             "price": "$59",
             "desc": "Shot de espresso y leche cremada.",
-            "img": "/assets/aistudio/DSC09686_75adbd08.jpg"
+            "img": asset("DSC09686_75adbd08.jpg")
           },
           {
             "name": "Capuccino",
@@ -849,7 +851,7 @@ export const MENU_DATA: Record<CategoryKey, MenuCategory> = {
               "vegano",
               "vegetariano"
             ],
-            "img": "/assets/aistudio/DSC07012_eca7e49c.jpg"
+            "img": asset("DSC07012_eca7e49c.jpg")
           },
           {
             "name": "Energético",
